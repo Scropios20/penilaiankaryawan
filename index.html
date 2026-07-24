@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penilaian Rekan Kerja - Pegawai Teladan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Hidden elements for asynchronous Google Forms submission -->
+  <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+  <form method="POST" target="hidden_iframe" id="real-google-form" style="display:none;">
+    <!-- Voter Identity -->
+    <input type="hidden" name="entry.172946375" id="entry.172946375">
+    
+    <!-- Q1 (Kedisiplinan) -->
+    <input type="hidden" name="entry.1172764076" id="entry.1172764076">
+    <input type="hidden" name="entry.667406807" id="entry.667406807">
+    <input type="hidden" name="entry.821291043" id="entry.821291043">
+    
+    <!-- Q2 (Energi Positif) -->
+    <input type="hidden" name="entry.1655685933" id="entry.1655685933">
+    <input type="hidden" name="entry.603660721" id="entry.603660721">
+    <input type="hidden" name="entry.1780363484" id="entry.1780363484">
+    
+    <!-- Q3 (Teman Diskusi Solutif) -->
+    <input type="hidden" name="entry.1440772113" id="entry.1440772113">
+    <input type="hidden" name="entry.217124217" id="entry.217124217">
+    <input type="hidden" name="entry.502694789" id="entry.502694789">
+    
+    <!-- Q4 (Sat-set & Tanggung Jawab) -->
+    <input type="hidden" name="entry.241218252" id="entry.241218252">
+    <input type="hidden" name="entry.1789757880" id="entry.1789757880">
+    <input type="hidden" name="entry.103395383" id="entry.103395383">
+    
+    <!-- Q5 (Trik & Cara Kerja Praktis) -->
+    <input type="hidden" name="entry.838929953" id="entry.838929953">
+    <input type="hidden" name="entry.2131433340" id="entry.2131433340">
+    <input type="hidden" name="entry.1034288732" id="entry.1034288732">
+    
+    <!-- Q6 (Cool & Rapi di bawah Deadline) -->
+    <input type="hidden" name="entry.1624184153" id="entry.1624184153">
+    <input type="hidden" name="entry.622116483" id="entry.622116483">
+    <input type="hidden" name="entry.293032745" id="entry.293032745">
+    
+    <!-- Q7 (Komunikasi Jelas) -->
+    <input type="hidden" name="entry.1601728395" id="entry.1601728395">
+    <input type="hidden" name="entry.325275427" id="entry.325275427">
+    <input type="hidden" name="entry.110919264" id="entry.110919264">
+    
+    <!-- Q8 (Asik Kerja Sama & Fast Response) -->
+    <input type="hidden" name="entry.616248580" id="entry.616248580">
+    <input type="hidden" name="entry.2133596251" id="entry.2133596251">
+    <input type="hidden" name="entry.1576415128" id="entry.1576415128">
+    
+    <!-- Q9 (Adem & Sopan Beri Saran) -->
+    <input type="hidden" name="entry.1697765697" id="entry.1697765697">
+    <input type="hidden" name="entry.1824981101" id="entry.1824981101">
+    <input type="hidden" name="entry.614601069" id="entry.614601069">
+    
+    <!-- Q10 (Teliti & Minim Salah) -->
+    <input type="hidden" name="entry.1482525708" id="entry.1482525708">
+    <input type="hidden" name="entry.106667127" id="entry.106667127">
+    <input type="hidden" name="entry.354149777" id="entry.354149777">
+    
+    <!-- Q11 (Rajin Cek Ulang Data) -->
+    <input type="hidden" name="entry.1754737579" id="entry.1754737579">
+    <input type="hidden" name="entry.1502248810" id="entry.1502248810">
+    <input type="hidden" name="entry.1188701437" id="entry.1188701437">
+    
+    <!-- Q12 (Ide Segar & Kreatif) -->
+    <input type="hidden" name="entry.1016816015" id="entry.1016816015">
+    <input type="hidden" name="entry.524092602" id="entry.524092602">
+    <input type="hidden" name="entry.445620205" id="entry.445620205">
+    
+    <!-- Q13 (Cepat Paham Aplikasi Baru) -->
+    <input type="hidden" name="entry.924751973" id="entry.924751973">
+    <input type="hidden" name="entry.1909118167" id="entry.1909118167">
+    <input type="hidden" name="entry.261381961" id="entry.261381961">
+  </form>
+
+  <!-- Sidebar Sidebar Menu -->
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">PT</div>
+      <div class="brand-name">
+        <h1>Pegawai Teladan</h1>
+        <p>Peer Assessment Portal</p>
+      </div>
+    </div>
+    
+    <nav>
+      <button class="nav-link active" data-tab="kuesioner">
+        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        Isi Kuesioner
+      </button>
+      <button class="nav-link" data-tab="simulator">
+        <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        Simulator Data
+      </button>
+    </nav>
+    
+    <div class="aside-footer">
+      <button id="theme-toggle" class="theme-toggle-btn">
+        <svg viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        Mode Gelap
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Wrapper -->
+  <main>
+    <header>
+      <button id="menu-toggle" class="menu-toggle">
+        <svg style="width:24px;height:24px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      
+      <div class="header-meta">
+        <div class="status-badge">Integrasi Form Aktif</div>
+      </div>
+    </header>
+
+    <div class="content-container">
+
+      <!-- ================== TAB: FORM WIZARD ================== -->
+      <section id="kuesioner" class="tab-content active">
+        <div class="section-header">
+          <h2>Kuesioner Penilaian Rekan Kerja</h2>
+          <p>Silakan isi kuesioner dengan objektif untuk mengapresiasi kinerja terbaik rekan kerja Anda.</p>
+        </div>
+
+        <div id="questionnaire-card" class="panel-card">
+          <!-- Progress Indicator Stepper -->
+          <div class="stepper-header">
+            <div class="step-indicator active" data-step="1">
+              <div class="step-circle">1</div>
+              <span>Identitas</span>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-indicator" data-step="2">
+              <div class="step-circle">2</div>
+              <span>Budaya 1</span>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-indicator" data-step="3">
+              <div class="step-circle">3</div>
+              <span>Budaya 2</span>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-indicator" data-step="4">
+              <div class="step-circle">4</div>
+              <span>Budaya 3</span>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-indicator" data-step="5">
+              <div class="step-circle">5</div>
+              <span>Budaya 4</span>
+            </div>
+            <div class="step-connector"></div>
+            <div class="step-indicator" data-step="6">
+              <div class="step-circle">6</div>
+              <span>Budaya 5</span>
+            </div>
+          </div>
+
+          <!-- ================== STEP 1: IDENTITAS VOTER ================== -->
+          <div class="step-panel active" data-step="1">
+            <div class="step-section-info">
+              <h4>Langkah 1: Identifikasi Diri</h4>
+              <p>Pilih nama Anda dari daftar karyawan di bawah ini sebelum melanjutkan ke pengisian kuesioner penilaian budaya.</p>
+            </div>
+            
+            <div class="form-group" style="max-width: 400px; margin: 3rem auto;">
+              <label class="form-label">Nama Anda</label>
+              <div class="searchable-select" data-field="entry.172946375">
+                <button type="button" class="select-trigger">
+                  <span class="selected-value">Pilih Nama Anda</span>
+                  <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="select-dropdown">
+                  <div class="search-box">
+                    <input type="text" class="search-input" placeholder="Cari nama Anda...">
+                  </div>
+                  <div class="options-list"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================== STEP 2: BUDAYA 1 ================== -->
+          <div class="step-panel" data-step="2">
+            <div class="step-section-info">
+              <h4>BUDAYA 1 - BE A LEADER, NOT A BOSS</h4>
+              <p>Apresiasi teman kantor yang mengayomi, rajin memberi contoh baik, dan selalu siap membantu rekan kerja saat mengalami kesulitan tugas.</p>
+            </div>
+
+            <!-- Q1 -->
+            <div class="question-card">
+              <div class="question-title">1. Menurutmu, siapa rekan kerja yang paling patut dicontoh dari cara kerja dan kedisiplinannya?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1172764076">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.667406807">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.821291043">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q2 -->
+            <div class="question-card">
+              <div class="question-title">2. Siapa yang paling rajin nyebarin energi positif, nyemangatin, atau ngerangkul temen-temen pas lagi pada pusing?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1655685933">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.603660721">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1780363484">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q3 -->
+            <div class="question-card">
+              <div class="question-title">3. Kalo lagi buntu sama pekerjaan, siapa sih rekan kerja yang paling enak diajak diskusi dan selalu punya solusi?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1440772113">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.217124217">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.502694789">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================== STEP 3: BUDAYA 2 ================== -->
+          <div class="step-panel" data-step="3">
+            <div class="step-section-info">
+              <h4>BUDAYA 2 - KERJA KERAS, KERJA CERDAS</h4>
+              <p>Apresiasi teman kantor yang kerjanya cepat, bertanggung jawab, pandai mencari solusi praktis, serta tetap tenang menghadapi tenggat waktu (deadline) yang padat.</p>
+            </div>
+
+            <!-- Q4 -->
+            <div class="question-card">
+              <div class="question-title">4. Siapa pegawai yang paling sat-set, tanggung jawab, dan paling jarang nunda-nunda kerjaan?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.241218252">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1789757880">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.103395383">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q5 -->
+            <div class="question-card">
+              <div class="question-title">5. Siapa yang paling jago nyari trik/cara kerja yang lebih praktis, cerdas, dan bikin pekerjaan cepat beres?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.838929953">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.2131433340">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1034288732">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q6 -->
+            <div class="question-card">
+              <div class="question-title">6. Siapa yang tetep bisa tenang, cool, dan hasil kerjanya tetep rapi meskipun lagi dikejar deadline ketat?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1624184153">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.622116483">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.293032745">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================== STEP 4: BUDAYA 3 ================== -->
+          <div class="step-panel" data-step="4">
+            <div class="step-section-info">
+              <h4>BUDAYA 3 - KOMUNIKASI, KOORDINASI, DAN DIPLOMASI (KKD)</h4>
+              <p>Pilih rekan kerja yang paling asik diajak berkolaborasi, tanggap/fast-response saat koordinasi, serta penyampaian saran-saran kerjanya sopan tanpa menyinggung perasaan.</p>
+            </div>
+
+            <!-- Q7 -->
+            <div class="question-card">
+              <div class="question-title">7. Siapa yang cara ngomongnya paling enak, jelas, dan gampang dimengerti pas nyampein informasi kerjaan?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1601728395">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.325275427">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.110919264">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q8 -->
+            <div class="question-card">
+              <div class="question-title">8. Siapa rekan kerja yang paling asik diajak kerja sama dan selalu fast response kalau berkoordinasi?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.616248580">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.2133596251">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1576415128">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q9 -->
+            <div class="question-card">
+              <div class="question-title">9. Siapa yang paling adem dan pinter nyampaiin saran/masukan tanpa bikin orang lain tersinggung?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1697765697">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1824981101">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.614601069">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================== STEP 5: BUDAYA 4 ================== -->
+          <div class="step-panel" data-step="5">
+            <div class="step-section-info">
+              <h4>BUDAYA 4 - KUALITAS DATA</h4>
+              <p>Apresiasi teman kantor yang teliti dan rapi dalam mengelola data atau dokumen, serta rajin melakukan pemeriksaan ulang untuk meminimalkan kekeliruan.</p>
+            </div>
+
+            <!-- Q10 -->
+            <div class="question-card">
+              <div class="question-title">10. Siapa yang paling teliti dan minim salah kalau lagi ngerjain data/dokumen?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1482525708">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.106667127">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.354149777">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q11 -->
+            <div class="question-card">
+              <div class="question-title">11. Siapa yang paling rajin ngecek ulang data sampai bener-bener dipastikan nggak ada yang keliru?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1754737579">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1502248810">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1188701437">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================== STEP 6: BUDAYA 5 ================== -->
+          <div class="step-panel" data-step="6">
+            <div class="step-section-info">
+              <h4>BUDAYA 5 - INOVASI SETIAP LINI</h4>
+              <p>Pilih rekan kerja yang kreatif menghasilkan gagasan baru yang menyegarkan demi kemajuan tim, atau yang paling tanggap mengadopsi cara kerja dan aplikasi digital baru di kantor.</p>
+            </div>
+
+            <!-- Q12 -->
+            <div class="question-card">
+              <div class="question-title">12. Siapa yang paling sering punya ide-ide baru yang segar dan kreatif buat kemajuan tim kita?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1016816015">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.524092602">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.445620205">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Q13 -->
+            <div class="question-card">
+              <div class="question-title">13. Siapa yang paling jago dan paling cepet paham kalau ada tools, aplikasi, atau cara baru di kantor?</div>
+              <div class="choices-row">
+                <div class="form-group">
+                  <label class="form-label">Pilihan 1 (+3 Poin)</label>
+                  <div class="searchable-select" data-field="entry.924751973">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 2 (+2 Poin)</label>
+                  <div class="searchable-select" data-field="entry.1909118167">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Pilihan 3 (+1 Poin)</label>
+                  <div class="searchable-select" data-field="entry.261381961">
+                    <button type="button" class="select-trigger">
+                      <span class="selected-value">Pilih Karyawan</span>
+                      <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="select-dropdown">
+                      <div class="search-box"><input type="text" class="search-input" placeholder="Cari nama..."></div>
+                      <div class="options-list"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Wizard Navigation Buttons -->
+          <div class="stepper-nav">
+            <div id="btn-prev-container">
+              <button type="button" id="btn-prev" class="btn btn-secondary">
+                <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2.5;fill:none;" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+                Kembali
+              </button>
+            </div>
+            <button type="button" id="btn-next" class="btn btn-primary" disabled>
+              <span id="btn-next-text">Lanjut</span>
+              <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2.5;fill:none;" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+
+
+      <!-- ================== TAB: SIMULATOR ================== -->
+      <section id="simulator" class="tab-content">
+        <div class="section-header">
+          <h2>Konsol Simulator Voting</h2>
+          <p>Alat simulasi untuk menguji sistem peringkat, grafik visual, dan penyimpanan lokal dengan otomatisasi data.</p>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel-card simulation-panel">
+            <div class="panel-title">
+              <h3>Generator Vote Acak</h3>
+            </div>
+            
+            <div style="font-size:0.9rem;line-height:1.5;color:var(--text-secondary);">
+              <p>Gunakan generator ini untuk menambahkan data vote acak ke database lokal (`localStorage`). Ini akan memetakan voters acak dan memberikan pilihan terunggul (P1, P2, P3) di 13 pertanyaan kuesioner.</p>
+            </div>
+
+            <div class="sim-control-group">
+              <label class="form-label" style="margin-bottom:0;">Jumlah Kuesioner Simulasi:</label>
+              <input type="number" id="sim-count" class="sim-input" value="10" min="1" max="200">
+            </div>
+
+            <div class="sim-btn-group">
+              <button id="btn-gen-mock" class="btn btn-primary">
+                <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2.5;fill:none;" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                Generate Vote
+              </button>
+              <button id="btn-export-csv" class="btn btn-secondary" style="color:var(--color-success);border-color:var(--color-success);">
+                <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2.5;fill:none;" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Ekspor Spreadsheet (CSV)
+              </button>
+              <button id="btn-clear-votes" class="btn btn-secondary" style="color:var(--color-danger);border-color:var(--color-danger);">
+                <svg style="width:16px;height:16px;stroke:currentColor;stroke-width:2.5;fill:none;" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg>
+                Reset Semua Data
+              </button>
+            </div>
+          </div>
+
+          <!-- Console logging output -->
+          <div class="panel-card" style="margin-bottom:0;">
+            <div class="panel-title">
+              <h3>Log Output Konsol</h3>
+            </div>
+            <div id="sim-console" class="sim-console">
+              <div class="sim-console-line info">[Sistem] Simulator siap digunakan.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Toast Notification System -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
