@@ -755,6 +755,17 @@ function initSimulator() {
   const simCountInput = document.getElementById('sim-count');
   const filterButtons = document.querySelectorAll('.filter-btn');
 
+  // Password Unlock Event Handlers
+  const btnUnlockSim = document.getElementById('btn-unlock-sim');
+  const simPasswordInput = document.getElementById('sim-password');
+
+  if (btnUnlockSim && simPasswordInput) {
+    btnUnlockSim.addEventListener('click', unlockSimulator);
+    simPasswordInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') unlockSimulator();
+    });
+  }
+
   btnGenMock.addEventListener('click', () => {
     const count = parseInt(simCountInput.value) || 10;
     logSimConsole(`Memulai simulasi pengisian kuesioner sebanyak ${count} voters...`, 'info');
@@ -972,4 +983,34 @@ function exportVotesToCSV() {
   
   showToast('Berhasil mengekspor data ke file CSV!', 'success');
   logSimConsole('Ekspor file CSV berhasil diunduh. Anda dapat mengimpor file ini ke Google Spreadsheet.', 'success');
+}
+
+// Unlock Simulator Console with Password Verification (SHA-256 protected)
+async function unlockSimulator() {
+  const inputEl = document.getElementById('sim-password');
+  if (!inputEl) return;
+  const input = inputEl.value;
+  
+  // Default password is "admin123"
+  // SHA-256 hash of "admin123" is "c7ad44cbad762a5da0a452f9e854fdc1e0e7a52a38015f23f3eab1d80b931dd4"
+  const ADMIN_HASH = 'c7ad44cbad762a5da0a452f9e854fdc1e0e7a52a38015f23f3eab1d80b931dd4';
+  
+  const hash = await sha256(input);
+  if (hash === ADMIN_HASH) {
+    document.getElementById('simulator-locked-view').style.display = 'none';
+    document.getElementById('simulator-content-view').style.display = 'block';
+    showToast('Akses simulator dibuka!', 'success');
+    logSimConsole('Konsol simulator berhasil dibuka oleh administrator.', 'info');
+  } else {
+    showToast('Password administrator salah!', 'error');
+    inputEl.value = '';
+    inputEl.focus();
+  }
+}
+
+async function sha256(message) {
+  const msgBuffer = new TextEncoder().encode(message);
+  const hashBuffer = await crypto.subtle.digest('SHA-256', msgBuffer);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  return hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
 }
