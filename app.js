@@ -518,25 +518,49 @@ function submitForm() {
   votes.push(newVote);
   localStorage.setItem('penilaian_votes', JSON.stringify(votes));
 
-  // Trigger real submission to Google Form by form submit
-  const formElement = document.getElementById('real-google-form');
+  // Send data to Google Apps Script Web App
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbzEiaXKtmpb7CWoF4TH2oK4cd54H6O30RusUbGQ-FW27aSNJNLiHqq67C1XfNHJkQfC/exec';
   
-  // Update action parameter
-  formElement.action = 'https://docs.google.com/forms/d/e/1FAIpQLSeI6GP6ZSu8tfpfypM7Yiq0cXafSQLACOuzCKfyqw6SIMvdqw/formResponse';
+  // Disable submission buttons to prevent double click
+  const btnNext = document.getElementById('btn-next');
+  let btnNextText = null;
+  if (btnNext) {
+    btnNext.disabled = true;
+    btnNextText = document.getElementById('btn-next-text');
+    if (btnNextText) btnNextText.textContent = 'Mengirim...';
+  }
   
-  // Submit asynchronously via hidden iframe
-  formElement.submit();
-
-  showToast('Berhasil mengirimkan penilaian rekan kerja!', 'success');
-  
-  // Reset form inputs & UI
-  resetForm();
-  updateMetrics();
-  
-  // Redirect to Kuesioner Tab
-  setTimeout(() => {
-    document.querySelector('.nav-link[data-tab="kuesioner"]').click();
-  }, 1000);
+  fetch(scriptURL, {
+    method: 'POST',
+    mode: 'no-cors', // Critical for cross-domain redirect in Google Web Apps
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      voterName: voterName,
+      responses: responses
+    })
+  })
+  .then(() => {
+    showToast('Berhasil mengirimkan penilaian rekan kerja!', 'success');
+    
+    // Reset form inputs & UI
+    resetForm();
+    updateMetrics();
+    
+    // Redirect to Kuesioner Tab (reload step 1)
+    setTimeout(() => {
+      document.querySelector('.nav-link[data-tab="kuesioner"]').click();
+    }, 1000);
+  })
+  .catch(err => {
+    console.error('Error sending vote:', err);
+    showToast('Gagal mengirimkan penilaian. Coba lagi!', 'error');
+    if (btnNext) {
+      btnNext.disabled = false;
+      if (btnNextText) btnNextText.textContent = 'Kirim Penilaian';
+    }
+  });
 }
 
 function resetForm() {
@@ -992,8 +1016,8 @@ async function unlockSimulator() {
   const input = inputEl.value;
   
   // Default password is "admin123"
-  // SHA-256 hash of "admin123" is "c7ad44cbad762a5da0a452f9e854fdc1e0e7a52a38015f23f3eab1d80b931dd4"
-  const ADMIN_HASH = 'c7ad44cbad762a5da0a452f9e854fdc1e0e7a52a38015f23f3eab1d80b931dd4';
+  // SHA-256 hash of "admin123" is "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+  const ADMIN_HASH = '240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9';
   
   const hash = await sha256(input);
   if (hash === ADMIN_HASH) {
